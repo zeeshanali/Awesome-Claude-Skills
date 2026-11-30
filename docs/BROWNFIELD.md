@@ -1,0 +1,8 @@
+# Brownfield walkthrough
+Existing software can be 20% finished, mature or in production. No restart or rewrite is required. Back up and close sessions; install into the existing repository. In terminal, lock and run `python3 .claude/vdsd/inventory.py`. This hashes tracked working-tree files, excludes common generated and secret paths and exports filenames/hashes, not contents. Exclusions are not comprehensive; inspect untracked files and sensitive paths manually. Do not stage secrets to get them indexed.
+
+Invoke `/adopt-project`. Explain intended product, known unfinished parts and exclusions. The skill directs incremental module discovery and writes baseline documents under `docs/vdsd/baseline/`, with progress evidence in `PROGRESS.md`. Continue using `/adoption-status` and `/adopt-project` after interruptions. No application changes or shell execution during locked discovery. Use `/validate-baseline` to confirm actual intent, unknowns and evidence. Baseline validation is not implementation approval.
+
+Start `/new-idea`, capture repeatedly, consolidate, discover, assess impact, plan, review, approve, build, verify. After verified changes run inventory again and `/sync-baseline`, then checkpoint. Inventory diff is against the previous run, not a validated baseline; preserve prior inventory or compare against last validated revision if multiple runs occur. Account for affected dependencies, not just changed files. Never infer overall completion percentage from file counts.
+
+If you already captured an idea before adoption, preserve its notes; adopt and validate first, then resume the same idea. Do not repeat completed discovery unless evidence has become stale.

@@ -1,0 +1,2 @@
+# Optional voice recorder project instructions
+Record each submitted transcript verbatim with active idea ID and unique capture ID. Ask for ID if unknown. Acknowledge and wait for further input. Do not silently clean, add requirements or plan. If asked, separately provide cleaned text and flag unclear words. EXPORT returns original notes with IDs for manual transfer to Claude. Keep external copies. Use the same IDs when comparing independently analyzed captures; avoid duplicate imports manually.

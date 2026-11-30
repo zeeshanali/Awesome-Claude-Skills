@@ -1,0 +1,396 @@
+{
+  "files": {
+    "docs/vdsd/DECISIONS.md": [
+      "28579d12f6f3833486c5878f26a3fa430a40e121c7f73a096ad0b7d9aeb684b6",
+      "94aa5b20fb3a8ef050eb0e23856af2f3b2a7f2f589b90cb2c1d499079e56361e"
+    ],
+    "docs/vdsd/SCOPE.md": [
+      "2b66eeb62aeae29a6da9b8e49579f5f863addbabc1e03fe4af6e8edf53034e08",
+      "e4035457d99fa356cf9e687b05f2b9fcbf270e04e0d42aa4e21ee1d718c33368"
+    ],
+    "docs/vdsd/NOTES.md": [
+      "398d50bd3e761a8e37403f6cec00b07450cb1d6260f2aa404c89369f09435a23",
+      "aca0c3814cdcaa71c7206176c9bd32fa2428f659aad06e87575029c3a06a3283"
+    ],
+    "docs/vdsd/BASELINE_PROTOCOL.md": [
+      "5a1781884cfe37d65d544ff3d764bbfb2be39479d4003090371543c231dae8e6",
+      "f1c0a0cebd4b654b3406fe5654ecfdc360e91ebbe7680badc78990a2a50a24bc"
+    ],
+    "docs/vdsd/BACKLOG.md": [
+      "905d0770aa54f9764b0319643f2cfc57b73b50ecb49dd2223b5da96c7bf326ac",
+      "10af2b001ea90ff1a32fa387251ce3d3c15bfd91a22439de43c4a591ed8e1789"
+    ],
+    "docs/vdsd/STATE.md": [
+      "9dfdfe9cf609940f75519dab38ad1f89078c13dbb32f3e57de16e03e005a048d",
+      "8bedf067d01e1b8f3c30761e6959ca201a787cf0755676459a6d044830e405c2"
+    ],
+    "docs/vdsd/RELEASES.md": [
+      "87f6b29752f2dc457f2f533e4fdecad37614b8c9e01fb4eb84f61192d19011d4",
+      "8e8d77df7180727c804f570fec46dbf0d87f4bdd243b106a0b1f2a8b77cc2796"
+    ],
+    "docs/vdsd/TRACEABILITY.md": [
+      "15072fed8def0ee229e8426eaeba008816a2a006a45ae72f9d1ad2c1a63c0a01",
+      "2af6b4a9e2602051d97698a5023c0b2c8432739c4b221a303aa6097d6d0fdb5c"
+    ],
+    "docs/vdsd/BENCHMARKS.md": [
+      "8f2203d0af343063061c95be2398ce39a96ddf17cf76377b5dd142671aef8668",
+      "efab57ad23594fe2823716a4c446d9fd5f035f08f778bda5c27bba6ae5609c14"
+    ],
+    "docs/vdsd/QUESTIONS.md": [
+      "02be464545886b837e273df4662534a6e7c8f3f2a7ef7447356d69215ab1b536",
+      "4835753b44722e01db920320c0ff3772f3c082223d9d2775b4ed34edd823d7b2"
+    ],
+    "docs/vdsd/CHECKPOINT.md": [
+      "6c67abbdf07b43dfb6779ff9db239a95f965da8f3f05ecf7c89744f3774be491",
+      "c213df2afd3d76e94934a46c72fc53770e5211ef623e15149d9411ee7220897c"
+    ],
+    "docs/vdsd/SYSTEM_MAP.md": [
+      "6f67230b71b51f28bca240e72e8b068a79fc2383d23fb6aeeec50d5ca8c4f01e",
+      "d57e09acb85ef9f2efba6be06642ac0e6ed60daebbc77796912e5914d5f2df82"
+    ],
+    "docs/vdsd/REQUIREMENTS.md": [
+      "1efe579effedca6f09d5968bebb0493adc7451f2ecc086c4ca27da9e8569cbb1",
+      "e82845c67bcfe469cf998186647b3dc2307699d5fb30b4daacba816f1c13f4ed"
+    ],
+    "docs/vdsd/PLAN.md": [
+      "ddf5561c91a4b0c8d7fbba163c8e675d367132cf05b0459e4097ebd354ce90a6",
+      "3080970d1dec9101cd94bb36a033f2f0a23d08f4014d2065fbbb36fe4181b35d"
+    ],
+    "docs/vdsd/REVIEW.md": [
+      "f84a394c0cf3eff70df692bf10f3d1a7afd86e574db06ca28797b21e5732d76a",
+      "8886f2e618619c570f82b4300c358abc5166dde6633341233ea454c5d4e69e9a"
+    ],
+    ".claude/agents/security.md": [
+      "121e096888e11f2205c05e129f5e510d7152c12b7ae1e88d494167706cfa6bdf"
+    ],
+    ".claude/agents/developer.md": [
+      "058d7f2b115715339f248464a3132a9a4f7d963ce22b66e37677f5ff9fcda78e"
+    ],
+    ".claude/agents/architect.md": [
+      "3f55580097cfbcb4aeee46047ed6afb7854a4b44dbd022f02c10102ea0dd1dfd",
+      "dcc76d50502c82f801ab0a82bf086d108b7bd01aa0de7118e2d0138318adf10b"
+    ],
+    ".claude/agents/reviewer.md": [
+      "57fbc65f6fe327ecebadcc540633195adca0f3d59e268821761e1cd17fcecaea"
+    ],
+    ".claude/agents/database.md": [
+      "676395a55752888780979cfc077056e760c9de1817034b5cc446bb21e7802615"
+    ],
+    ".claude/agents/qa.md": [
+      "7a6c72f445e2a695e8f08eda5caf4961e88fa083e8eca3eea507a9b26f109d00"
+    ],
+    ".claude/agents/performance.md": [
+      "508c8368c063d5103e0f4c93c02607363e1e96117f989b6b38dc6cc946d6ea28"
+    ],
+    ".claude/agents/ux.md": [
+      "6626dab9bd4484a54696f741e24872cff763a005b88bd39e275a5959378e7da1"
+    ],
+    ".claude/agents/researcher.md": [
+      "38381b7086e9dd2b42cfd08eb543960e5e2ebc6c41c0a73375d437c67810e17f"
+    ],
+    ".claude/agents/devops.md": [
+      "9388eec6e1a1f5179bc7838a811f02418256d739d4b054ebeb460e86c63e4270"
+    ],
+    ".claude/agents/algorithm.md": [
+      "aaa79e3f2b8056d42f4569075a813be8b900330b02603f236ee9efc983cae947"
+    ],
+    ".claude/vdsd/ROUTING.md": [
+      "a9d115f3a87ba652547aa9a465cb54fc6d5e21fb336b7b9e6f644bb887878821",
+      "fb8f4a5f14e7677b1bc5001a783439af8361e0e0583372aa861e73cc5eb875a0"
+    ],
+    ".claude/vdsd/event.py": [
+      "b24b919fbab26ac7ab3891498519f511cf96414daac384d5029d1f147b32a9f9",
+      "4f1ed089a7087509bdb1d6929719e960907b10afbb74dc0aad6abfc487d0cb00"
+    ],
+    ".claude/vdsd/raw_capture.py": [
+      "33d340254d570b102bb9b98354045570dcfcce07464619b8804a5c4f0381b667",
+      "a8397fbfd7dac2ea2c3e4c406df949266dae539a1a278d13447ec41069c83af0"
+    ],
+    ".claude/vdsd/guard.py": [
+      "31f8a0d743c2d716a48922e76b0e17221b571a177c6838b1a54e31ddc5926494",
+      "6ed145d10a9c569dde15973a42188249511691e3c6abb33c691a3dd4627c2382"
+    ],
+    ".claude/vdsd/inventory.py": [
+      "81c8d3720553d5ad682329c6615ab5d92c53a8e37e8801a4236f1d20740eccf7",
+      "6ffe62b9210a49fcf30442b9698b9259175c82e2f44b04acbdcd35abbffe7cd1"
+    ],
+    ".claude/vdsd/control.py": [
+      "031e4c5adef2564752ee423a2019d2535db232fe2924288deaba4305542bebb4",
+      "7d6373f2fcc3dde33caa0111aa105961f98560aedc4330fed6e9bd2f3c00b0c2"
+    ],
+    ".claude/skills/impact-analysis/SKILL.md": [
+      "4c62f9d770e136fbcb807145fdac9c25c9de379fe6685daa3724a03416b0913b",
+      "4175e189f6d2a7583a0e7c62c9268112a9ea5199bd9a0f120bea6de5458e8e18"
+    ],
+    ".claude/skills/resume-idea/SKILL.md": [
+      "69ba56fdf76d8b0bdb24c671dd791a70dce53158bed860abc639ed5566c838ff",
+      "91ba258e27e6b7a438208d2159e80cec529a67b895459b271043ff48a6391145"
+    ],
+    ".claude/skills/design-ui/SKILL.md": [
+      "44b3a0bd519882f5a2c4ba8a4b59dd64c22e4ff987b71c1c3bdca52ee88c7fef",
+      "e8d5e2d8fd8d21e2170b0bddf56b66d6e786222d68ccdd9a1dcd327a318f6bd0"
+    ],
+    ".claude/skills/estimate-effort/SKILL.md": [
+      "c7126514fdcd25a048b776755731befcc386412929545986b15d50fa583e3840",
+      "b2b5a467da0dc9ca116ec2fc1900287dd06efb663cb28f81ccce944302c87bba"
+    ],
+    ".claude/skills/job-design/SKILL.md": [
+      "ad681203f424a73137885158f439ab9b7c9c9129645ef49b3b1b4682a77f515b",
+      "1dad34657fbe67a636a542edb1ec7236fadbdc278b2b29647bab5b00a1ddfeba"
+    ],
+    ".claude/skills/bug-fix/SKILL.md": [
+      "6a6e250e89b37068d06dfa1af86690bce6f80b1ab357775b6469afbab8535cd3",
+      "1901be36caf5e39f8f8188f6160048a15859569732540e63861250beb33b30ab"
+    ],
+    ".claude/skills/escalate/SKILL.md": [
+      "df433ba0f8962f2d817f27613e2077a36e73fb2ff1f3530ed135f5d161403344",
+      "a8fa176326ea0cafd53919ff84697e02e52e845c8bc579f898fccfda51f9f867"
+    ],
+    ".claude/skills/release-review/SKILL.md": [
+      "579f556a8c9d8c15f97aeaa85e9901ad4d8a7dcce2d97ea50a6e22ca2f3f5afd",
+      "d63331a12b7aecfd1b48609ef99b926c0bd912faeb9ba915e99fa166afac98d6"
+    ],
+    ".claude/skills/discover/SKILL.md": [
+      "dbce9efd3ab6fc6be4217eb43b696f74aa6113e4a62f2ac80fa550a6d35033e9",
+      "cbc509ca6e0fe568a6677c5cea1ccc4e5de5e4889f9906e39c838fbf9f1ffe40"
+    ],
+    ".claude/skills/refactor/SKILL.md": [
+      "1f10d5833899cc07c6698f0de7d4cedef4afdfdac70536be608baffccb83f32d",
+      "96736f643eea4af8ba316c3d5af51d08763c16f69413bcac6e9d14c757111633"
+    ],
+    ".claude/skills/greenfield-start/SKILL.md": [
+      "d98d512cab6cf0c547b732b7e24ba7a82298d619f9a01be08d3161274e3baa13",
+      "7e141628dfeeb5fd6ec2df64dc0cdeadc80a9bec8064c4ad36dc5d6a8443f388"
+    ],
+    ".claude/skills/adopt-project/SKILL.md": [
+      "c0dc3e8966b778e701c024dc0be19510229306fbfe0daa65da2e9e4aa8db2674",
+      "b6d680535d50c8fed4d8858619f425a62517e6f827eabfba0d60b4ea67f19529"
+    ],
+    ".claude/skills/prepare-plan/SKILL.md": [
+      "b79c0658f13843addd854bc1c3ec6855c53f3c9ad7b95b2ce75e503f3ad08855",
+      "73a40db83ecaa27220995d4790a65e8e2cbc7b28b5f7d6ee2e85131831ab81a8"
+    ],
+    ".claude/skills/technical-debt/SKILL.md": [
+      "e5185279ea0d70c99e089e4a5a5884932ef4b3419743fcaa5ff799181d1392db",
+      "9a14a1ac0982ae197c74b463cffa9173389eda7f72ae9ea153843b28dfc99359"
+    ],
+    ".claude/skills/resume-work/SKILL.md": [
+      "02e697c5a118b0619b835e4af7af38874a83c5bdff6defa52f9c354b0ce234a6",
+      "ed37a99b24786014a5df08df421aa91e79e3a9d18b8c495ec61979f634c83d63"
+    ],
+    ".claude/skills/performance/SKILL.md": [
+      "c0f2c7369c5a29ac83078e6f90a816e25489bdd1ce083bb681c3db9fc732dc7d",
+      "ed872e2d0e9663a13f36d33024c723ef2237171989fc2c55ce81d9b079cc8863"
+    ],
+    ".claude/skills/consolidate/SKILL.md": [
+      "e15c027a787ea68426afe54e988d5953fbedac5c3d67678d454b75ad433ff957",
+      "c443ffac985192771f54e07b032a932bb919e0cce09ca248eb48f273beb75774"
+    ],
+    ".claude/skills/security-review/SKILL.md": [
+      "de124c05452430c1f674e89dbad13839b507780e614c7279b6f2c789099c4e26",
+      "7a42faa47240c05ef38cf5cfa3eaccebfe5b4dacbf8ccb73a4c89675e27f7fe8"
+    ],
+    ".claude/skills/inventory-features/SKILL.md": [
+      "59a0c2e5564199d1ab1e3d32f8c151f48d106fc03db2ad43a47df14a20b2dff5",
+      "03e0e264e2cda03afd4040f12d02eb298bca3e14fb78de6c3d7dd0db2c05e59a"
+    ],
+    ".claude/skills/usage-review/SKILL.md": [
+      "642e129bef43cb4820e460e86f50def6b7bf261d4686367605ee0aef7ba90ff8",
+      "ae859ee5110ff34862572546beafcf0b5bb9a526f99a8c80887f934a027c99dd"
+    ],
+    ".claude/skills/verify/SKILL.md": [
+      "25e22e2d59450dbd931ea74c7638e45146d7e06395f8a457e385cecd7fc0310b",
+      "9e4583737bdfd6e09d1888bbb9ee1ae29807aabd0379e6fbe45051205bcbb9df"
+    ],
+    ".claude/skills/orchestrate/SKILL.md": [
+      "aa491c9f940f6419ef0929ca78138653dfa9874d09b9515c5db2814504e3b3cf",
+      "2bd3b76052ac14cb816a11e76f4dec8e6caa6ef1e7425c8974a9a87ca3473f8a"
+    ],
+    ".claude/skills/gap-analysis/SKILL.md": [
+      "e0cb2fdf8db2566f8683340ba5a56b12857243302ef6d85e6b9a597e27b69b22",
+      "4af40409da14d83e700b549514ebcd9b201612b2b1a77565415039dbfbde0f37"
+    ],
+    ".claude/skills/context-optimize/SKILL.md": [
+      "5192d9ea23ca145a97bbc2dbf50d37f50c2dd5a5a25fd5f5a78f404caf339d5a",
+      "e6fa308ce5578555dfb6cb9144fe6ca777b26ae638407307e559dd2aefbce4e2"
+    ],
+    ".claude/skills/reverse-engineer/SKILL.md": [
+      "8df00e13f04d42fc43754e9290b019dae6de5c1124774b584bac6868b95869d0",
+      "ae1d2f707a871e759f77f5e52b4b839ec412e59b04b86131cca38df895c57c45"
+    ],
+    ".claude/skills/capture-review/SKILL.md": [
+      "e189990e177daa738bfd262851403d03f584ee16ff01c6b95234dadcb3ad963f",
+      "df7f8fd4cbc975b4e25a3d088c190dfdb13c5f27f1f070ae044451aa8214c809"
+    ],
+    ".claude/skills/recover-requirements/SKILL.md": [
+      "df8cf75f2ef405b8cae30303f38e371413c72d683b8a9a98e42f544d6e10c9f3",
+      "f70c8c34dee07673a931f9edceca5f8cd4accf615766ca2122d7e399e578ef73"
+    ],
+    ".claude/skills/auto-route/SKILL.md": [
+      "192a72b0bcb4c98a6aec620b5a38ddb0614e5868a48345c183031bf49351f6ad",
+      "81dc6eef934f8d998c92ccabba42bf102c10b914b690a240a30d145f31aae796"
+    ],
+    ".claude/skills/backlog/SKILL.md": [
+      "cdc8a571fa2eef0644833a8316ffba7b3f156002b14237b66d3ec4183608f5a1",
+      "d1f5c047fb166676e155046f5cf853e3a7fdc1473bb71aeb66ec5037b0ad696b"
+    ],
+    ".claude/skills/review-plan/SKILL.md": [
+      "3b509fba226587768bc5d5d3559dc9cfd22d943884694abab218755b37713fc0",
+      "557e8b916c56a6100780aee162389be34b3620b0ec3eeec615366728355f52e4"
+    ],
+    ".claude/skills/token-audit/SKILL.md": [
+      "23733c5886f6676cfa3f7d43e7101c497898583fec668f2e717969871dd4df48",
+      "5002c5f60137ce3eec2291747e41064fd823333d450467eb614b2ff20868b508"
+    ],
+    ".claude/skills/adoption-status/SKILL.md": [
+      "3cd73a56f45a7e8bde69d768e26e49c3b033ecfd70fcab7470067e3ccd62b505",
+      "718569c64d6ed72cdf99833017aa4e9007db737b8905b8a66281b1e26727ba81"
+    ],
+    ".claude/skills/design-algorithm/SKILL.md": [
+      "8fbcbd605416b12384e99373a5a155fa068275c784235c12711b98e1d30814a2",
+      "d2f3c40620528abddf12f54166b2e466b8aa53b5d1224a1a8ebbe987eb00e65e"
+    ],
+    ".claude/skills/assess-project/SKILL.md": [
+      "e8a51351d8d7d2a7ee3323f4c320d3f1a7d9693ac2dd7cbfe86ecf7efe3bc0b3",
+      "71cfbbedae59b0ebbf997caa5e5d10e9d65cb3cb4d73784cce7de1fad2b5cb78"
+    ],
+    ".claude/skills/capture/SKILL.md": [
+      "88b291df30d17746cfed73b343965047dcdd53016893db07b0107448a10a6f6c",
+      "9519ba2b2b9fcdd088148805e1473617c9e16715e89c6e6652d3dd776dade11b"
+    ],
+    ".claude/skills/research/SKILL.md": [
+      "539cd9936884bc3566b2a66802a23c15953be02921307bc03887ee69f136f894",
+      "42f4972877acff86447d72ed2254cf2b9a877d8656d0d5b5104799d37688970f"
+    ],
+    ".claude/skills/new-idea/SKILL.md": [
+      "0752e30da20d05a786a652ef91004f9f76e6202c4cffde2df2741e3a689627da",
+      "cbac9156ea743b6b80a34041efeb2fcaf771aa45377bb8e13caaf25ee94d5e23"
+    ],
+    ".claude/skills/capture-summary/SKILL.md": [
+      "149ba41d532a50be402710614603c61680a95c3f80848f47eb70a569c25cee63",
+      "3563274040a045905ee251cb9c4d2338551a24719b0f9fe277dd6a33f98c26e8"
+    ],
+    ".claude/skills/validate-baseline/SKILL.md": [
+      "83b4d72d0686734a9165c6871397b8405be435a45236a2b20b0452664fe79f2d",
+      "29dc45609bdbe1ac1272bfc21486dcf7b7717e5b43df3c79b4ef860b2a4e6191"
+    ],
+    ".claude/skills/sync-baseline/SKILL.md": [
+      "ca170c911a525df4191de4cdaebaa326f69751abbd98ab7bc6e6eb16b05c4a9f",
+      "d39ad866ecead8352988b428d33c1c78ac1ae514f9f6edec1b28271579ffa427"
+    ],
+    ".claude/skills/capture-status/SKILL.md": [
+      "b961d84ee56b352168b3e37ba26cdb4d3efef18de080604b525a6b9c105e377a",
+      "d1a89dc361d7269525fb427e6ba7b56ca2b4724e5fcca3fa3fa5ebf3e6229b6f"
+    ],
+    ".claude/skills/start-build/SKILL.md": [
+      "3677d2f00d949545534f3574c58ada6dcb75a30af22bda4e60a26c44192a84f5",
+      "42642a8ed47b90971ba29f996b7bc7c0ef21a67634fcdb6ad137bca5f0f0f6a3"
+    ],
+    ".claude/skills/assess-complexity/SKILL.md": [
+      "f1cdc9e426a23a8512979d2e97e2192a1e9595d037092c2b74a0b01742f2eab4",
+      "fe02967a487abb56eceb0eb1c14e6431092945c3a898fc3db7ababd1103883c9"
+    ],
+    ".claude/skills/map-codebase/SKILL.md": [
+      "2e7a8b1606a60a1e5c0ba2f93d1bbc6f6950ca0f5a11cff6cac88aac927d1afe",
+      "856e5b142ce3b3f2fc5d2895325db7ae1c33d1016aa5e97406af8860f25800da"
+    ],
+    ".claude/skills/checkpoint/SKILL.md": [
+      "364e54c25467c879bb0eb749a29100c32a5fe99a1d5328b38e640b0da523179e",
+      "0779e1c50e4de5b8df47551739d5a50071c184222a0109706e48e3d33972d00a"
+    ],
+    ".claude/skills/recover-decisions/SKILL.md": [
+      "077e38c4ef9cc9f9353c8d8cbeeeff5e4e51dea26019d1cc040c9b2e16c4838b",
+      "e292dab6888f019d50666b2e43d432aaa26d525529118988781608acebf4c56c"
+    ],
+    ".claude/skills/reopen-capture/SKILL.md": [
+      "357702628b2c3a1d9bebffd132890f4652145cbb8b5f34e2581019a3914cbe88",
+      "0f63c7ff72471759c44c51f8fb17ec5443cb26e3aca407c76ed03d71072fb27d"
+    ],
+    ".claude/skills/feedback/SKILL.md": [
+      "3d10d25000e5c13ccad595649d45989ffbadecba1324c41a12beba970f651416",
+      "bbdd50c66b881e8c8e32cedc56207d907c70a5b1046444a59ecc2beb36f3a004"
+    ],
+    ".claude/skills/iterate/SKILL.md": [
+      "cd64d3ca1b4821cb5f95d68e70cea1b822b6e81088204f8cde0d01bf1f643605",
+      "ce4c8f1653ffe220c1ab47976a1e34cb5591cf45c13c857130bad8c7284bf974"
+    ],
+    ".claude/skills/change-request/SKILL.md": [
+      "bbac0973020b2dd4848c0e413ff91f1182c2419ecec1c4cf19172e9710b9af1a",
+      "000b3ba3f5e789b708e3741090d05291f45af92fcbc75457e85c4b646528e90d"
+    ],
+    ".claude/skills/pause-idea/SKILL.md": [
+      "5e69baf69f71d2ebd945bf95ecea4e2e403f111fa047eda16f94e80541a51683",
+      "d524c91b4ef8eb021f39f02b6259bca41485616c6e243248cf8505c6a56f4167"
+    ],
+    ".claude/skills/generate-baseline/SKILL.md": [
+      "0d8616031ed293abd99c37b22b06b9695d25fe92d7511d1af3ec48998d8115d2",
+      "6fc3dee5ef1f091fd0721a39519b88293a8361453385ee2b86f0b54f79f25651"
+    ],
+    ".claude/skills/revise-plan/SKILL.md": [
+      "b01b1af0f70310b1576deed1f8538b900d74d315f948c0d8ce7075cdd6b658a2",
+      "27600b627a89f7822f677a77dd6b0a601bb1565c865e7fffd4d6b340b274e7ef"
+    ],
+    ".claude/vdsd/auto_continue.py": [
+      "6cfb03fb84f9bf3b7117b311ba869cf8a91ac0d08e7155bdcff739886c6a55ec",
+      "6cfb03fb84f9bf3b7117b311ba869cf8a91ac0d08e7155bdcff739886c6a55ec"
+    ],
+    ".claude/vdsd/WORKFLOW.md": [
+      "494f74e419c9bcea553864010ab50aa283cb63e2fde3eaffe21582c2934bd3d3",
+      "494f74e419c9bcea553864010ab50aa283cb63e2fde3eaffe21582c2934bd3d3"
+    ],
+    ".claude/vdsd/PROTOCOL.md": [
+      "f517c64327e65af460d016db6136cc7a074fd61a1020ac01ccda2c67b3bc6e97"
+    ],
+    ".claude/skills/next/SKILL.md": [
+      "4a876f5b1db01ab2e67e6bf77df8d86087246b84091636e3d452ef088197ec5b",
+      "4a876f5b1db01ab2e67e6bf77df8d86087246b84091636e3d452ef088197ec5b"
+    ],
+    ".claude/skills/workflow-status/SKILL.md": [
+      "c1d89b443633d93ee2f99e101e40dc769ed64a93b637817c43ade7c2c6410f96",
+      "c1d89b443633d93ee2f99e101e40dc769ed64a93b637817c43ade7c2c6410f96"
+    ],
+    ".claude/skills/requirements-status/SKILL.md": [
+      "a34ed42ebe37ca2fe37fcadbc223821b7c67f5005d4073fe52623d765dcd0d43"
+    ],
+    ".claude/skills/auto-continue/SKILL.md": [
+      "7af3fb2e0d131324cda25d25f51610381531ef889f1e5bdc1779576eb0625375",
+      "7af3fb2e0d131324cda25d25f51610381531ef889f1e5bdc1779576eb0625375"
+    ],
+    ".claude/agents/code-reviewer.md": [
+      "1bc7548d6a090d00629a32eeafcc333febcb3b58a62e4ba869d6fc4f3bd9cd0b"
+    ],
+    ".claude/agents/requirements-analyst.md": [
+      "6707b028cd42dd8408d86609702ef152c6bd61b227b0465812f3104be9720294"
+    ],
+    ".claude/agents/context-auditor.md": [
+      "6eef50bfe05b3abc5128b1860ee22a054b3fa0c960580251db30704254a4b55e"
+    ],
+    ".claude/agents/database-reviewer.md": [
+      "17578a7c6744b2d301ec0d11ea261a214ec47622df3edd587d83a9f966e25c07"
+    ],
+    ".claude/agents/release-reviewer.md": [
+      "2070501ea53f9111ec2a7a335dbf88d5ceeef4f601f25640f50d6f49a254178b"
+    ],
+    ".claude/agents/ui-reviewer.md": [
+      "51b1d853cc5ce7078995f376df7f59a1644601c01888b8220310cb63552cbad3"
+    ],
+    ".claude/agents/performance-analyst.md": [
+      "63a2ad1b95875b376eac6acd50b614fd88e486ccd15d49217d918dc5e9e6eb07"
+    ],
+    ".claude/agents/research-analyst.md": [
+      "2eb0d865945c9c239f959ef7792554540b34cc9e511b119ffaf523c942bef749"
+    ],
+    ".claude/agents/test-designer.md": [
+      "af7049dfb537cef350c9222b194b5baa2f6b5e3947ffbc725716424b9df8289d"
+    ],
+    ".claude/agents/security-reviewer.md": [
+      "90ec815b7233fc35462a530bcabf0a4eecb0a4fe2323257f87e674413d7dc0f8"
+    ]
+  },
+  "instruction_blocks": [
+    "## VDSD 3.2\nOne active major idea; multiple captures over any duration. Read STATE.md and CHECKPOINT.md first. Raw notes are immutable; preserve corrections as new notes. Do not plan until explicitly asked to consolidate and plan. Never code before human terminal approval. Scope changes require relocking and review. Use relevant files only, preserve working behavior, test and checkpoint. No production deployment without separate permission. Use deterministic tools for monitoring and batch jobs. Read .claude/vdsd/ROUTING.md for substantial tasks; assess complexity in the current turn, not a separate classifier by default. No fixed model per skill. Never claim a model switch occurred unless confirmed. Ask before extra agents or expensive escalation. Planning guard is a workflow aid, not a sandbox.\n\nFor existing projects use /adopt-project and BASELINE_PROTOCOL.md; for new projects use /greenfield-start. Baseline is separate from active iteration scope. Preserve source and existing behavior.\n",
+    "## VDSD 3.0\nOne active idea at a time. Never batch unrelated ideas. Capture voice notes verbatim, distinguish confirmed requirements from proposals, ask focused questions. Before coding, inspect only relevant files, compare alternatives, define acceptance tests, exclusions, dependencies, migration and rollback. Update only affected documents. No source edits or execution during planning; human must approve the current scope using the terminal control script. Never approve on the user's behalf. During build, implement only approved scope; stop for scope changes. Default to one agent; ask before extra agents or expensive research. Use compact checkpoints, not full chat histories. Never use AI for routine monitoring or deterministic batch processing. Do not claim tests passed without evidence. No production deployment without separate permission.\nRead docs/vdsd/STATE.md and CHECKPOINT.md first. Use the installed skills. Human terminal commands: python3 .claude/vdsd/control.py lock or approve. Planning guard is a workflow aid, not a security sandbox.\n",
+    "## VDSD 3.1\nOne active major idea; multiple captures over any duration. Read STATE.md and CHECKPOINT.md first. Raw notes are immutable; preserve corrections as new notes. Do not plan until explicitly asked to consolidate and plan. Never code before human terminal approval. Scope changes require relocking and review. Use relevant files only, preserve working behavior, test and checkpoint. No production deployment without separate permission. Use deterministic tools for monitoring and batch jobs. Read .claude/vdsd/ROUTING.md for substantial tasks; assess complexity in the current turn, not a separate classifier by default. No fixed model per skill. Never claim a model switch occurred unless confirmed. Ask before extra agents or expensive escalation. Planning guard is a workflow aid, not a sandbox.\n",
+    "<!-- VDSD managed start -->\n## VDSD managed instructions\nRead `.claude/vdsd/PROTOCOL.md` for VDSD tasks and respect human terminal approval. One major idea per iteration, multiple capture sessions. Use /greenfield-start for new software, /adopt-project for existing software, /iterate for subsequent independent ideas. Read /next or /workflow-status only when requested. Never bypass hooks or permission prompts. Preserve working behavior and evidence. No automatic production deployment or publication.\n<!-- VDSD managed end -->"
+  ]
+}

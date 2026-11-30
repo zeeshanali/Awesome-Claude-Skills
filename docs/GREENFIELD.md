@@ -1,0 +1,6 @@
+# Greenfield walkthrough
+Example: build a local document-search application. Create a new folder, `git init`, install per INSTALL.md. Start `/greenfield-start` and describe product vision. The skill opens an idea, not application code. Repeat `/capture` for language support, offline requirements or UI changes. If interrupted, `/pause-idea` and `/resume-idea`. Keep unrelated ideas in `/backlog`.
+
+When ready, `/consolidate` produces stable requirement IDs, references to raw captures, acceptance criteria, conflicts and proposals. `/discover` resolves consequential unknowns. Use `/design-ui`, `/design-algorithm` or `/research` only when needed. `/prepare-plan` writes a scoped plan with task IDs and tests; `/review-plan` identifies blockers. Read the documents, resolve blockers, then approve from the terminal. `/start-build` implements the approved slice, `/verify` checks actual tests, `/checkpoint` saves evidence. Refresh and sync baseline as the app evolves. Lock and `/iterate` for the next independent idea.
+
+Example capture: `/capture The first release must search documents offline.` Later: `/capture Add Arabic and English keyword search; semantic search is a future idea.` Consolidation should preserve both original notes and distinguish the future idea from current scope. It should not silently implement it.

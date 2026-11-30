@@ -1,0 +1,2 @@
+## VDSD managed instructions
+Read `.claude/vdsd/PROTOCOL.md` for VDSD tasks and respect human terminal approval. One major idea per iteration, multiple capture sessions. Use /greenfield-start for new software, /adopt-project for existing software, /iterate for subsequent independent ideas. Read /next or /workflow-status only when requested. Never bypass hooks or permission prompts. Preserve working behavior and evidence. No automatic production deployment or publication.

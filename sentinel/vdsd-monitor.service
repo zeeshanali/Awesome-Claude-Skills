@@ -1,0 +1,5 @@
+[Unit]
+Description=VDSD local status snapshot
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/.local/share/vdsd/status.py
