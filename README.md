@@ -30,23 +30,44 @@ VDSD is inspired by iterative Agile development, requirements engineering, speci
 
 ## How it works
 
-```mermaid
-flowchart TD
-    G[Greenfield: greenfield-start] --> C[One active idea]
-    B[Brownfield: adopt-project] --> V[Validate baseline]
-    V --> C
-    C --> R[Capture repeatedly]
-    R --> R
-    R --> S[Consolidate requirements]
-    S --> D[Discover and assess impact]
-    D --> P[Prepare and review plan]
-    P --> A{Human approves?}
-    A -->|Revise| R
-    A -->|Yes| I[Implement approved tasks]
-    I --> T[Verify and checkpoint]
-    T --> Y[Sync baseline]
-    Y --> N[Next independent idea]
-    N --> C
+```text
+ GREENFIELD                     BROWNFIELD
+ New application                Existing application
+       |                               |
+ /greenfield-start              /adopt-project
+       |                        /validate-baseline
+       |                               |
+       +---------------+---------------+
+                       |
+                  /new-idea
+                       |
+                    /capture  <--- Repeat as needed
+                       |
+                  /consolidate
+                       |
+                   /discover
+                       |
+                /impact-analysis
+                       |
+                 /prepare-plan
+                       |
+                  /review-plan
+                       |
+                 HUMAN APPROVAL
+                       |
+                  /start-build
+                       |
+                /auto-continue (optional)
+                       |
+                    /verify
+                       |
+                 /sync-baseline
+                       |
+                  /checkpoint
+                       |
+                    /iterate
+                       |
+                 Next major idea
 ```
 
 The initial baseline describes the application as it exists. The active iteration describes what should change next. The two must not be confused. Capture is not authorization to implement; a plan is not authorization either. Only the owner approves a specific snapshot of the plan.
